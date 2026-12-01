@@ -3,31 +3,33 @@
   "dir": {
    "st": "live",
    "today": [
-    "Sürüm 3.09: Android yayında, iPhone incelemede.",
-    "Harita 6 (sörf) bu sürüme girmedi, çalışma sürüyor."
+    "Mağazada 3.46; 3.49 (festival ödül uyarısı, GEÇ → bitiş, reklamsızda istekli reklam) incelemeden geçti mi kontrol.",
+    "main'de yayınlanmamış: v3.50-v3.56.",
+    "Yeni işler dağıtıldı: Mega/Roket/Haftalık kristal paketi, mağaza videosu."
    ],
-   "next": "Play ödeme doğrulamasını yaptır (17 Aralık son gün).",
+   "next": "Play ödeme doğrulaması (17 Aralık son gün).",
    "rule": "QA ve Build Size onayı olmadan yayına izin vermez."
   },
   "map": {
    "st": "wait",
    "today": [
-    "Harita 5 (cangıl) tapınak yolu: 18 m pist, dev ağaç tüneli, nehir, filler, içine girilen tapınak.",
-    "Filler artık pisti kesmiyor, sağ kenarda oyuncuyla paralel yürüyor.",
-    "Cangılda ilk rampa nehir köprüsünden sonraya alındı.",
-    "Çöl ve cangılda buz halkalar kalktı, büyük rampalar haritanın kendi modeli."
+    "Harita 6 sörf yayında (3.44).",
+    "Harita 6: 9 düzeltme (festival kutusu yok, kamera geniş, dalış 3 atlayışta 1, aquapark ortada).",
+    "Çölde deve geçitleri geri (sağdan sola).",
+    "Cangıl 2400 rampa önü düzeltildi."
    ],
-   "next": "Unity'de oynayıp görmek. Harita 5 hâlâ kilitli.",
+   "next": "Harita 6'yı telefonda baştan sona oynamak.",
    "rule": "Haritayı istenmeden değiştirmez."
   },
   "sled": {
    "st": "wait",
    "today": [
-    "Altın toplama alanı genişledi (0,9 m → 1,4 m). Oyuncu: 'altın almak zor'.",
-    "Çok yavaşken rokete basınca daha güçlü itiş.",
-    "Roket tek dokunuşla tüm yakıtı yakar."
+    "İlk tur 750 m hızlı ('pat diye duruyor' şikayeti).",
+    "Üstünden uçarak geçilen engel artık çarpmaz.",
+    "Büyük rampanın yanında havalanma düzeltildi.",
+    "Kartopu biraz daha geniş çarpar."
    ],
-   "next": "Unity'de deneme.",
+   "next": "Unity'de deneme, sonraki yayın.",
    "rule": "Bir telefonda ölçülen değer diğerine geçerli sayılmaz."
   },
   "mphys": {
@@ -42,37 +44,41 @@
   "ui": {
    "st": "wait",
    "today": [
-    "Cangıl haritasında cangıl arayüzü (yosunlu tapınak taşı, 39 görsel).",
-    "Ses kapalıyken müzik çalmaya devam ediyor (iki ayar ayrı).",
-    "Harita bitince 'yükseltmeler sıfırlandı, kristal kaldı' notu (7 dil)."
+    "Haritalar listesinde kendi rekorun (en iyi süre).",
+    "Sörf arayüzü: boyalı tekne tahtası.",
+    "GEÇ'e basınca bitiş ekranı hemen.",
+    "İnternet yoksa 'İnternete bağlan'."
    ],
-   "next": "Telefonda bakmak.",
+   "next": "Mağaza videosu (Unity kaydı, 1080x1920).",
    "rule": "Yeni görsel önce sana gösterilir, onayınla girer."
   },
   "sales": {
-   "st": "ok",
+   "st": "wait",
    "today": [
-    "Ucuz ilk paket (19,99 TL): hiç ödeme yapmamış oyuncuya 8. turdan sonra bir kez.",
-    "Pembe karakter artık ücretsiz."
+    "Zorunlu reklam düz 4 turda bir (canlı).",
+    "Haritada tek seferlik mağaza örnekleri (kalkan, roket, iz).",
+    "Başlangıç paketi görseli + Görevler yeni görünüm.",
+    "Yeni: Mega, Roket, Haftalık kristal paketi (banner'lı) başladı."
    ],
-   "next": "iPhone reklamını yeniden kontrol.",
+   "next": "Paket fiyat/içerik onayı, Play + App Store ürünleri.",
    "rule": "Kendi reklamına tıklamak yasak."
   },
   "ana": {
-   "st": "ok",
+   "st": "wait",
    "today": [
-    "'Enerji yok, bekleme yok' mağaza metni 14 dilde hazır.",
-    "Ölçüm olayları için test komutu eklendi."
+    "Haftalık rapor 1 Ara hazır.",
+    "Ülke bazlı reklam planı yazıldı."
    ],
-   "next": "Yayından 1-2 hafta sonra ilk haftalık rapor.",
+   "next": "Mağaza videosu yüklenince dönüşüme bak.",
    "rule": "Rakip adı mağaza metnine yazılmaz."
   },
   "live": {
-   "st": "wait",
+   "st": "live",
    "today": [
-    "Kis Festivali: odul alininca KAZANDIN ekrani eklendi (v3.02)"
+    "Kış Festivali: ödül uyarısı + duyuru en fazla 2 kez (3.48).",
+    "Tüm ödülleri alan oyuncuda pistte hediye yok."
    ],
-   "next": "Telefonda dene, sonraki yayinla gider",
+   "next": "31 Aralık festival bitişi.",
    "rule": "Aynı anda tek kampanya."
   },
   "psy": {
@@ -97,28 +103,33 @@
   "size": {
    "st": "wait",
    "today": [
-    "3.09: iPhone 197 MB (sınırda), Android AAB 160 MB."
+    "3.49: iPhone indirme 185 MB, telefonda 305 MB.",
+    "Android AAB 149 MB."
    ],
-   "next": "Sonraki sürümde iPhone boyutunu küçült.",
+   "next": "Yeni paket bannerları ana paketi büyütmesin.",
    "rule": "Optimize edilmeden yayın yok."
   },
   "qa": {
    "st": "wait",
    "today": [
-    "3.44 iOS + Play incelemede (harita 6 sorf acik)"
+    "Crashlytics eklendi (ilk rapor yeni sürümle).",
+    "v3.50-v3.56 Unity'de oynanarak denenmedi."
    ],
-   "next": "Onay sonrasi version.json 3.44; harita 6 telefonda bastan sona oyna",
+   "next": "Yayın öncesi otomatik deneme aracı.",
    "rule": "Kritik hata varsa onay vermez."
   }
  },
  "todo": [
-  "v2.86 - v2.97 işlerini Unity'de oynayarak denemek.",
-  "Harita 5 (cangıl) için telefon ölçümü, sonra kilidi açma kararı.",
-  "Yayın öncesi boyut ölçümü (Build Size).",
-  "Panelde eksik anahtarlar: GitHub, bildirim, iPhone."
+  "3.49 inceleme durumu, onaysa version.json 3.49.",
+  "Yeni paketler: Mega, Roket, Haftalık kristal (banner).",
+  "Mağaza videosu: Unity kaydı → App Store + Play.",
+  "v3.50-v3.56'yı Unity'de denemek, sonra yayın.",
+  "Harita 6 telefonda baştan sona.",
+  "Play ödeme doğrulaması (17 Aralık).",
+  "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-11-26T01:12:20+03:00",
- "by": "yayin",
+ "updated": "2026-12-01T10:26:07+03:00",
+ "by": "Genel Müdür",
  "morning": {
   "date": "2026-11-19",
   "time": "09:15",
