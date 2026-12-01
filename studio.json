@@ -3,11 +3,12 @@
   "dir": {
    "st": "live",
    "today": [
-    "Mağazada 3.46; 3.49 (festival ödül uyarısı, GEÇ → bitiş, reklamsızda istekli reklam) incelemeden geçti mi kontrol.",
-    "main'de yayınlanmamış: v3.50-v3.56.",
-    "Yeni işler dağıtıldı: Mega/Roket/Haftalık kristal paketi, mağaza videosu."
+    "İlk 100 hedefi başladı: günlük ölçüm (claude/ILK100-GUNLUK.md).",
+    "iOS + Play'de Yarış kategorisi ilk 100'de değiliz (TR/US/BR).",
+    "Bulgu: oyun Yarış kategorisinde DEĞİL (iOS Aksiyon, Play Arcade).",
+    "Onay bekliyor: kategoriyi Yarış yap + v3.57 yayını (video ile)."
    ],
-   "next": "Play ödeme doğrulaması (17 Aralık son gün).",
+   "next": "Emre onayı: kategori Yarış + 3.57 yayını.",
    "rule": "QA ve Build Size onayı olmadan yayına izin vermez."
   },
   "map": {
@@ -128,8 +129,8 @@
   "Play ödeme doğrulaması (17 Aralık).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-12-01T10:26:07+03:00",
- "by": "Genel Müdür",
+ "updated": "2026-12-01T12:06:31+03:00",
+ "by": "Genel Müdür (İlk 100)",
  "morning": {
   "date": "2026-11-19",
   "time": "09:15",
