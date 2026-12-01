@@ -3,10 +3,10 @@
   "dir": {
    "st": "live",
    "today": [
-    "İlk 100 hedefi başladı: günlük ölçüm (claude/ILK100-GUNLUK.md).",
-    "iOS + Play'de Yarış kategorisi ilk 100'de değiliz (TR/US/BR).",
-    "Bulgu: oyun Yarış kategorisinde DEĞİL (iOS Aksiyon, Play Arcade).",
-    "Onay bekliyor: kategoriyi Yarış yap + v3.57 yayını (video ile)."
+    "İlk 100: Yarış kategorisinde ilk 100'de değiliz.",
+    "Oyun Yarış kategorisinde değil (iOS Aksiyon, Play Arcade).",
+    "Tutma: 1. gün %19, 7. gün %5.",
+    "2 haftalık plan yazıldı (ILK100-PLAN-2HAFTA)."
    ],
    "next": "Emre onayı: kategori Yarış + 3.57 yayını.",
    "rule": "QA ve Build Size onayı olmadan yayına izin vermez."
@@ -121,15 +121,16 @@
   }
  },
  "todo": [
-  "3.49 inceleme durumu, onaysa version.json 3.49.",
-  "Yeni paketler: Mega, Roket, Haftalık kristal (banner).",
-  "Mağaza videosu: Unity kaydı → App Store + Play.",
-  "v3.50-v3.56'yı Unity'de denemek, sonra yayın.",
-  "Harita 6 telefonda baştan sona.",
-  "Play ödeme doğrulaması (17 Aralık).",
+  "Kategori → Yarış (Emre onayı).",
+  "v3.57 yayını + mağaza videosu (Emre onayı).",
+  "Play ödeme belgesi (17 Aralık).",
+  "Yarış odaklı mağaza metni, 14 dil.",
+  "Türkiye iOS günde 30+ indirme: Instagram + YouTuber.",
+  "1. gün tutma %19 → %25: ilk 2 dakika.",
+  "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-12-01T12:06:31+03:00",
+ "updated": "2026-12-01T12:09:03+03:00",
  "by": "Genel Müdür (İlk 100)",
  "morning": {
   "date": "2026-11-19",
