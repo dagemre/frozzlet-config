@@ -3,12 +3,12 @@
   "dir": {
    "st": "live",
    "today": [
-    "İlk 100: Yarış kategorisinde ilk 100'de değiliz.",
-    "Oyun Yarış kategorisinde değil (iOS Aksiyon, Play Arcade).",
-    "Tutma: 1. gün %19, 7. gün %5.",
-    "2 haftalık plan yazıldı (ILK100-PLAN-2HAFTA)."
+    "2 Ara ölçüm: iOS Yarış ilk 100'de yok (TR/US/BR/GB/DE)",
+    "iOS 3.61 yayında, Play 3.69 yayında (Play kategori: Yarış)",
+    "iOS alt kategori sırası düzeltildi: Yarış 1., Gündelik 2. (3.69 ile yayına)",
+    "iOS ilk indirme 30g 170 (+11), AdMob 7g ₺261"
    ],
-   "next": "Emre onayı: kategori Yarış + 3.57 yayını.",
+   "next": "İndirme hızı: TR'de günde 40-60 indirme için reklam bütçesi kararı (Emre)",
    "rule": "QA ve Build Size onayı olmadan yayına izin vermez."
   },
   "map": {
@@ -130,7 +130,7 @@
   "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-12-01T12:09:03+03:00",
+ "updated": "2026-12-02T10:50:59+03:00",
  "by": "Genel Müdür (İlk 100)",
  "morning": {
   "date": "2026-11-19",
