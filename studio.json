@@ -14,12 +14,10 @@
   "map": {
    "st": "wait",
    "today": [
-    "Harita 6 sörf yayında (3.44).",
-    "Harita 6: 9 düzeltme (festival kutusu yok, kamera geniş, dalış 3 atlayışta 1, aquapark ortada).",
-    "Çölde deve geçitleri geri (sağdan sola).",
-    "Cangıl 2400 rampa önü düzeltildi."
+    "Frozzlet Cup Arena v3.77-v3.80: yaris sonucu ekrani, arena garaji, esit ekipman, aydinlik hava",
+    "Arayuz temasi: taslak A secildi"
    ],
-   "next": "Harita 6'yı telefonda baştan sona oynamak.",
+   "next": "Arena arayuz temasi A uretimi (yeni sohbet)",
    "rule": "Haritayı istenmeden değiştirmez."
   },
   "sled": {
@@ -45,12 +43,10 @@
   "ui": {
    "st": "wait",
    "today": [
-    "Haritalar listesinde kendi rekorun (en iyi süre).",
-    "Sörf arayüzü: boyalı tekne tahtası.",
-    "GEÇ'e basınca bitiş ekranı hemen.",
-    "İnternet yoksa 'İnternete bağlan'."
+    "Arena bitis ekrani KAZANDIN/KAYBETTIN",
+    "Arena arayuz taslagi A onaylandi"
    ],
-   "next": "Mağaza videosu (Unity kaydı, 1080x1920).",
+   "next": "72 arayuz parcasi A stilinde",
    "rule": "Yeni görsel önce sana gösterilir, onayınla girer."
   },
   "sales": {
@@ -130,8 +126,8 @@
   "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-12-02T10:50:59+03:00",
- "by": "Genel Müdür (İlk 100)",
+ "updated": "2026-12-03T10:25:45+03:00",
+ "by": "Arena sohbeti 3 Ara",
  "morning": {
   "date": "2026-11-19",
   "time": "09:15",
