@@ -12,6 +12,7 @@
     "ads_int_gap": 120,
     "ads_int_secs": 100000,
     "outfit_on": true,
-    "ads_int_runs": 5
+    "ads_int_runs": 5,
+    "chest_k": 3
   }
 }
