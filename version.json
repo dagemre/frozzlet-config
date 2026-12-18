@@ -9,11 +9,11 @@
     "rush_carry": 75,
     "fest_r_gems": 5,
     "fest_gap": 42,
-    "ads_int_gap": 120,
     "ads_int_secs": 100000,
     "outfit_on": true,
     "ads_int_runs": 5,
     "chest_k": 2,
-    "zz_win": 1.0
+    "zz_win": 1.0,
+    "ads_gap_s": 120
   }
 }
