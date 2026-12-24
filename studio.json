@@ -60,10 +60,10 @@
   "ana": {
    "st": "wait",
    "today": [
-    "Haftalık rapor 1 Ara hazır.",
-    "Ülke bazlı reklam planı yazıldı."
+    "Dokunma, zorlanma, çarpma ve çıkış ölçümü oyuna eklendi.",
+    "Google Analytics'te \"Dokunma ve çarpma\" sayfası hazır."
    ],
-   "next": "Mağaza videosu yüklenince dönüşüme bak.",
+   "next": "Sıradaki sürüm yayına çıkınca yeni verilere bak.",
    "rule": "Rakip adı mağaza metnine yazılmaz."
   },
   "live": {
@@ -123,8 +123,8 @@
   "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-12-24T13:55:24+03:00",
- "by": "Claude (tahta kızak)",
+ "updated": "2026-12-24T16:25:47+03:00",
+ "by": "Analiz",
  "morning": {
   "date": "2026-11-19",
   "time": "09:15",
