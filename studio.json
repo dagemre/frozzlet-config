@@ -23,12 +23,9 @@
   "sled": {
    "st": "wait",
    "today": [
-    "İlk tur 750 m hızlı ('pat diye duruyor' şikayeti).",
-    "Üstünden uçarak geçilen engel artık çarpmaz.",
-    "Büyük rampanın yanında havalanma düzeltildi.",
-    "Kartopu biraz daha geniş çarpar."
+    "Tahta kızak artık bütün haritalarda zemine oturuyor"
    ],
-   "next": "Unity'de deneme, sonraki yayın.",
+   "next": "Sıradaki sürüme eklenecek",
    "rule": "Bir telefonda ölçülen değer diğerine geçerli sayılmaz."
   },
   "mphys": {
@@ -126,8 +123,8 @@
   "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-12-03T10:25:45+03:00",
- "by": "Arena sohbeti 3 Ara",
+ "updated": "2026-12-24T11:42:16+03:00",
+ "by": "Claude (tahta kızak)",
  "morning": {
   "date": "2026-11-19",
   "time": "09:15",
