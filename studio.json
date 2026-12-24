@@ -21,9 +21,9 @@
    "rule": "Haritayı istenmeden değiştirmez."
   },
   "sled": {
-   "st": "wait",
+   "st": "ok",
    "today": [
-    "Tahta kızak artık bütün haritalarda zemine oturuyor"
+    "Tahta kızak zemine oturuyor, Emre onayladı"
    ],
    "next": "Sıradaki sürüme eklenecek",
    "rule": "Bir telefonda ölçülen değer diğerine geçerli sayılmaz."
@@ -123,7 +123,7 @@
   "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-12-24T11:42:16+03:00",
+ "updated": "2026-12-24T13:55:24+03:00",
  "by": "Claude (tahta kızak)",
  "morning": {
   "date": "2026-11-19",
