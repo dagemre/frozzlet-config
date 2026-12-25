@@ -1,14 +1,11 @@
 {
  "depts": {
   "dir": {
-   "st": "live",
+   "st": "wait",
    "today": [
-    "2 Ara ölçüm: iOS Yarış ilk 100'de yok (TR/US/BR/GB/DE)",
-    "iOS 3.61 yayında, Play 3.69 yayında (Play kategori: Yarış)",
-    "iOS alt kategori sırası düzeltildi: Yarış 1., Gündelik 2. (3.69 ile yayına)",
-    "iOS ilk indirme 30g 170 (+11), AdMob 7g ₺261"
+    "4.70 App Store ve Google Play incelemesine gönderildi (26 Ara 00:03)"
    ],
-   "next": "İndirme hızı: TR'de günde 40-60 indirme için reklam bütçesi kararı (Emre)",
+   "next": "Onay gelince güncelle kartı 4.70 (Emre onayıyla)",
    "rule": "QA ve Build Size onayı olmadan yayına izin vermez."
   },
   "map": {
@@ -95,21 +92,19 @@
    "rule": "Rakip adı sadece iç raporda."
   },
   "size": {
-   "st": "wait",
+   "st": "ok",
    "today": [
-    "3.49: iPhone indirme 185 MB, telefonda 305 MB.",
-    "Android AAB 149 MB."
+    "4.70: iPhone indirme 198,3 MB, Android 163 MB"
    ],
-   "next": "Yeni paket bannerları ana paketi büyütmesin.",
+   "next": "Sıradaki sürümde yer aç, sınır 200 MB",
    "rule": "Optimize edilmeden yayın yok."
   },
   "qa": {
-   "st": "wait",
+   "st": "ok",
    "today": [
-    "Crashlytics eklendi (ilk rapor yeni sürümle).",
-    "v3.50-v3.56 Unity'de oynanarak denenmedi."
+    "4.70: 7 harita iPhone 11 ve Redmi'de denendi"
    ],
-   "next": "Yayın öncesi otomatik deneme aracı.",
+   "next": "Android'de satın alma ve gerçek reklam",
    "rule": "Kritik hata varsa onay vermez."
   }
  },
@@ -123,8 +118,8 @@
   "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-12-24T16:25:47+03:00",
- "by": "Analiz",
+ "updated": "2026-12-26T00:05:19+03:00",
+ "by": "Genel müdür",
  "morning": {
   "date": "2026-11-19",
   "time": "09:15",
