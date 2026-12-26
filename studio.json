@@ -37,10 +37,9 @@
   "ui": {
    "st": "wait",
    "today": [
-    "Arena bitis ekrani KAZANDIN/KAYBETTIN",
-    "Arena arayuz taslagi A onaylandi"
+    "Yeni DURAKLATILDI kartı oyunda, Unity'de geçti"
    ],
-   "next": "72 arayuz parcasi A stilinde",
+   "next": "Emre'nin bakışı, sonra telefonda deneme",
    "rule": "Yeni görsel önce sana gösterilir, onayınla girer."
   },
   "sales": {
@@ -118,8 +117,8 @@
   "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-12-26T00:05:19+03:00",
- "by": "Genel müdür",
+ "updated": "2026-12-26T16:26:40+03:00",
+ "by": "UI",
  "morning": {
   "date": "2026-11-19",
   "time": "09:15",
