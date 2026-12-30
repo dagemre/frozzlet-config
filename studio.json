@@ -38,7 +38,7 @@
   "ui": {
    "st": "wait",
    "today": [
-    "Yeni DURAKLATILDI kartı oyunda, Unity'de geçti"
+    "Yeni duraklatma ekranı oyunda: 7 haritada kendi manzarası, karşıdan kamera"
    ],
    "next": "Emre'nin bakışı, sonra telefonda deneme",
    "rule": "Yeni görsel önce sana gösterilir, onayınla girer."
@@ -119,8 +119,8 @@
   "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-12-30T15:29:23+03:00",
- "by": "Kızak ekibi",
+ "updated": "2026-12-30T17:04:50+03:00",
+ "by": "Duraklatma ekranı sohbeti",
  "morning": {
   "date": "2026-11-19",
   "time": "09:15",
