@@ -38,10 +38,9 @@
   "ui": {
    "st": "wait",
    "today": [
-    "Roket düğmesi ve yakıt barı tek parça oldu (5.14)",
-    "Yeni duraklatma ekranı oyunda: 7 haritada kendi manzarası, karşıdan kamera"
+    "Duraklatınca kameranın zıplaması düzeldi (Unity: 7 harita, Hızlı Tur, Arena)"
    ],
-   "next": "Emre roket düğmesine bakacak, sonra telefonda denenecek",
+   "next": "Sıradaki TestFlight, telefonda deneme",
    "rule": "Yeni görsel önce sana gösterilir, onayınla girer."
   },
   "sales": {
@@ -120,8 +119,8 @@
   "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-12-30T19:26:16+03:00",
- "by": "TestFlight 5.16",
+ "updated": "2026-12-30T20:27:03+03:00",
+ "by": "Duraklatma kamera sohbeti",
  "morning": {
   "date": "2026-11-19",
   "time": "09:15",
