@@ -16,6 +16,7 @@
     "zz_win": 1.0,
     "ads_gap_s": 120,
     "h1_gems_on": false,
+    "h1_wall_k": 0.25,
     "zz_on": true,
     "cp_ny_gems": 25,
     "week_day": 3
