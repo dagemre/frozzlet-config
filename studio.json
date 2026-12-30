@@ -38,9 +38,10 @@
   "ui": {
    "st": "wait",
    "today": [
+    "Roket düğmesi ve yakıt barı tek parça oldu (5.14)",
     "Yeni duraklatma ekranı oyunda: 7 haritada kendi manzarası, karşıdan kamera"
    ],
-   "next": "Emre'nin bakışı, sonra telefonda deneme",
+   "next": "Emre roket düğmesine bakacak, sonra telefonda denenecek",
    "rule": "Yeni görsel önce sana gösterilir, onayınla girer."
   },
   "sales": {
@@ -119,8 +120,8 @@
   "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-12-30T17:30:04+03:00",
- "by": "Kızak ekibi",
+ "updated": "2026-12-30T18:16:46+03:00",
+ "by": "Roket düğmesi",
  "morning": {
   "date": "2026-11-19",
   "time": "09:15",
