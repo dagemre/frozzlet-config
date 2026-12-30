@@ -45,12 +45,13 @@
   "sales": {
    "st": "wait",
    "today": [
+    "iPhone Meta reklam ölçümü ve oyuna açılan linkler hazır, yayında değil.",
     "Zorunlu reklam düz 4 turda bir (canlı).",
     "Haritada tek seferlik mağaza örnekleri (kalkan, roket, iz).",
     "Başlangıç paketi görseli + Görevler yeni görünüm.",
     "Yeni: Mega, Roket, Haftalık kristal paketi (banner'lı) başladı."
    ],
-   "next": "Paket fiyat/içerik onayı, Play + App Store ürünleri.",
+   "next": "Meta kimliği Emre'den; sonra sıradaki sürüm. Paket fiyat/içerik onayı, Play + App Store ürünleri.",
    "rule": "Kendi reklamına tıklamak yasak."
   },
   "ana": {
@@ -117,8 +118,8 @@
   "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-12-26T16:26:40+03:00",
- "by": "UI",
+ "updated": "2026-12-30T15:19:15+03:00",
+ "by": "Claude",
  "morning": {
   "date": "2026-11-19",
   "time": "09:15",
