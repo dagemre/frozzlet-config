@@ -3,9 +3,9 @@
   "dir": {
    "st": "wait",
    "today": [
-    "4.70 App Store ve Google Play incelemesine gönderildi (26 Ara 00:03)"
+    "TestFlight 5.16 yüklendi (30 Ara 19:25)"
    ],
-   "next": "Onay gelince güncelle kartı 4.70 (Emre onayıyla)",
+   "next": "Emre telefonda baksın",
    "rule": "QA ve Build Size onayı olmadan yayına izin vermez."
   },
   "map": {
@@ -94,19 +94,19 @@
    "rule": "Rakip adı sadece iç raporda."
   },
   "size": {
-   "st": "ok",
+   "st": "wait",
    "today": [
-    "4.70: iPhone indirme 198,3 MB, Android 163 MB"
+    "5.16: telefonda 465 MB (5.11: 458 MB)"
    ],
-   "next": "Sıradaki sürümde yer aç, sınır 200 MB",
+   "next": "Mağazadan önce Apple indirme ölçümü, sınır 200 MB",
    "rule": "Optimize edilmeden yayın yok."
   },
   "qa": {
-   "st": "ok",
+   "st": "wait",
    "today": [
-    "4.70: 7 harita iPhone 11 ve Redmi'de denendi"
+    "5.16: 7 harita, Hızlı Tur ve Arena Unity'de denendi"
    ],
-   "next": "Android'de satın alma ve gerçek reklam",
+   "next": "Telefonda deneme",
    "rule": "Kritik hata varsa onay vermez."
   }
  },
@@ -120,8 +120,8 @@
   "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-12-30T18:16:46+03:00",
- "by": "Roket düğmesi",
+ "updated": "2026-12-30T19:26:16+03:00",
+ "by": "TestFlight 5.16",
  "morning": {
   "date": "2026-11-19",
   "time": "09:15",
