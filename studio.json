@@ -18,11 +18,12 @@
    "rule": "Haritayı istenmeden değiştirmez."
   },
   "sled": {
-   "st": "ok",
+   "st": "wait",
    "today": [
+    "Kızak karı yarıyor: iki yandan kar savruluyor (harita 1 ve 2)",
     "Tahta kızak zemine oturuyor, Emre onayladı"
    ],
-   "next": "Sıradaki sürüme eklenecek",
+   "next": "Emre Unity'de bakacak, sonra telefonda akıcılık ölçümü",
    "rule": "Bir telefonda ölçülen değer diğerine geçerli sayılmaz."
   },
   "mphys": {
@@ -118,8 +119,8 @@
   "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-12-30T15:19:15+03:00",
- "by": "Claude",
+ "updated": "2026-12-30T15:29:23+03:00",
+ "by": "Kızak ekibi",
  "morning": {
   "date": "2026-11-19",
   "time": "09:15",
