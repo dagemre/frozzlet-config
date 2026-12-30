@@ -38,7 +38,7 @@
   "ui": {
    "st": "wait",
    "today": [
-    "Duraklatınca kameranın zıplaması düzeldi (Unity: 7 harita, Hızlı Tur, Arena)"
+    "Yeni sade duraklatma ekranı oyuna kondu (Unity: 7 harita, Hızlı Tur, Arena, 8 dil)"
    ],
    "next": "Sıradaki TestFlight, telefonda deneme",
    "rule": "Yeni görsel önce sana gösterilir, onayınla girer."
@@ -119,8 +119,8 @@
   "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-12-30T20:27:03+03:00",
- "by": "Duraklatma kamera sohbeti",
+ "updated": "2026-12-30T22:46:28+03:00",
+ "by": "Duraklatma ekranı sohbeti",
  "morning": {
   "date": "2026-11-19",
   "time": "09:15",
