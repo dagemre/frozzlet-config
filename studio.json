@@ -20,10 +20,10 @@
   "sled": {
    "st": "wait",
    "today": [
-    "Kızak karı yarıyor: iki yandan kar savruluyor (harita 1 ve 2)",
+    "Kızak karı yarıyor: Emre beğendi, kar yığınları azaltıldı",
     "Tahta kızak zemine oturuyor, Emre onayladı"
    ],
-   "next": "Emre Unity'de bakacak, sonra telefonda akıcılık ölçümü",
+   "next": "Emre Unity'de son hale bakacak, sonra telefonda akıcılık ölçümü",
    "rule": "Bir telefonda ölçülen değer diğerine geçerli sayılmaz."
   },
   "mphys": {
@@ -119,8 +119,8 @@
   "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-12-30T17:04:50+03:00",
- "by": "Duraklatma ekranı sohbeti",
+ "updated": "2026-12-30T17:30:04+03:00",
+ "by": "Kızak ekibi",
  "morning": {
   "date": "2026-11-19",
   "time": "09:15",
