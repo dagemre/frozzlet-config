@@ -6,6 +6,7 @@
   "latest_android": "5.00",
   "latest_ios": "5.00",
   "cfg": {
+    "meta_test": true,
     "rush_carry": 75,
     "fest_r_gems": 5,
     "fest_gap": 42,
