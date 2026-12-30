@@ -38,6 +38,7 @@
   "ui": {
    "st": "wait",
    "today": [
+    "Kızak yükselirken parlama karakterin arkasına alındı",
     "Yeni sade duraklatma ekranı oyuna kondu (Unity: 7 harita, Hızlı Tur, Arena, 8 dil)"
    ],
    "next": "Sıradaki TestFlight, telefonda deneme",
@@ -119,8 +120,8 @@
   "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-12-30T22:46:28+03:00",
- "by": "Duraklatma ekranı sohbeti",
+ "updated": "2026-12-30T23:33:45+03:00",
+ "by": "Kızak parlaması",
  "morning": {
   "date": "2026-11-19",
   "time": "09:15",
