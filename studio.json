@@ -38,6 +38,7 @@
   "ui": {
    "st": "wait",
    "today": [
+    "Harita 1 ana sayfasından sandık simgesi kaldırıldı (Unity'de geçti)",
     "Mağazada 5 bölüme resimli arka plan (Unity'de geçti)",
     "Reklamsız pakette video oynuyor (Unity'de geçti)"
    ],
@@ -120,8 +121,8 @@
   "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-12-31T19:48:23+03:00",
- "by": "UI/UX",
+ "updated": "2026-12-31T23:11:27+03:00",
+ "by": "Sandık simgesi",
  "morning": {
   "date": "2026-11-19",
   "time": "09:15",
