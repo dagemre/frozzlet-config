@@ -38,10 +38,10 @@
   "ui": {
    "st": "wait",
    "today": [
-    "Kızak yükselirken parlama karakterin arkasına alındı",
-    "Yeni sade duraklatma ekranı oyuna kondu (Unity: 7 harita, Hızlı Tur, Arena, 8 dil)"
+    "Mağaza açık mavi yeni görünüme geçti",
+    "Unity'de 7 harita ve 8 dilde denendi"
    ],
-   "next": "Sıradaki TestFlight, telefonda deneme",
+   "next": "Emre'nin bakışı, sonra telefonda deneme",
    "rule": "Yeni görsel önce sana gösterilir, onayınla girer."
   },
   "sales": {
@@ -120,8 +120,8 @@
   "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-12-30T23:33:45+03:00",
- "by": "Kızak parlaması",
+ "updated": "2026-12-31T10:46:46+03:00",
+ "by": "UI ekibi",
  "morning": {
   "date": "2026-11-19",
   "time": "09:15",
