@@ -104,9 +104,9 @@
   "qa": {
    "st": "wait",
    "today": [
-    "5.16: 7 harita, Hızlı Tur ve Arena Unity'de denendi"
+    "TestFlight 5.27 yüklendi (yeni mağaza, Ramazan, Son Hak, duraklatma, davet)"
    ],
-   "next": "Telefonda deneme",
+   "next": "Emre telefonda baksın",
    "rule": "Kritik hata varsa onay vermez."
   }
  },
@@ -120,8 +120,8 @@
   "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-12-31T13:07:28+03:00",
- "by": "mağaza",
+ "updated": "2026-12-31T13:59:31+03:00",
+ "by": "TestFlight 5.27",
  "morning": {
   "date": "2026-11-19",
   "time": "09:15",
