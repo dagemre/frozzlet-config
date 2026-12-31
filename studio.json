@@ -36,12 +36,12 @@
    "rule": "Haritayı istenmeden değiştirmez."
   },
   "ui": {
-   "st": "wait",
+   "st": "ok",
    "today": [
-    "Mağaza açık mavi yeni görünüme geçti",
-    "Unity'de 7 harita ve 8 dilde denendi"
+    "Açık mavi mağaza onaylandı, banner hareketleri geri geldi",
+    "Devam kartındaki düğmede fiyat yazıyor"
    ],
-   "next": "Emre'nin bakışı, sonra telefonda deneme",
+   "next": "Telefonda deneme",
    "rule": "Yeni görsel önce sana gösterilir, onayınla girer."
   },
   "sales": {
@@ -120,8 +120,8 @@
   "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-12-31T10:46:46+03:00",
- "by": "UI ekibi",
+ "updated": "2026-12-31T13:07:28+03:00",
+ "by": "mağaza",
  "morning": {
   "date": "2026-11-19",
   "time": "09:15",
