@@ -36,12 +36,12 @@
    "rule": "Haritayı istenmeden değiştirmez."
   },
   "ui": {
-   "st": "ok",
+   "st": "wait",
    "today": [
-    "Açık mavi mağaza onaylandı, banner hareketleri geri geldi",
-    "Devam kartındaki düğmede fiyat yazıyor"
+    "Mağazada 5 bölüme resimli arka plan (Unity'de geçti)",
+    "Reklamsız pakette video oynuyor (Unity'de geçti)"
    ],
-   "next": "Telefonda deneme",
+   "next": "Telefonda bakılacak, sıradaki TestFlight",
    "rule": "Yeni görsel önce sana gösterilir, onayınla girer."
   },
   "sales": {
@@ -120,8 +120,8 @@
   "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-12-31T13:59:31+03:00",
- "by": "TestFlight 5.27",
+ "updated": "2026-12-31T19:48:23+03:00",
+ "by": "UI/UX",
  "morning": {
   "date": "2026-11-19",
   "time": "09:15",
