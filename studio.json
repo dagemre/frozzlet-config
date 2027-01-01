@@ -95,19 +95,20 @@
    "rule": "Rakip adı sadece iç raporda."
   },
   "size": {
-   "st": "wait",
+   "st": "ok",
    "today": [
-    "5.16: telefonda 465 MB (5.11: 458 MB)"
+    "5.34 iPhone 11: telefonda 452 MB (5.27: 454)",
+    "Paket kapısı 8/8 tamam"
    ],
-   "next": "Mağazadan önce Apple indirme ölçümü, sınır 200 MB",
+   "next": "Apple indirme ölçümü mağazadan önce",
    "rule": "Optimize edilmeden yayın yok."
   },
   "qa": {
    "st": "wait",
    "today": [
-    "TestFlight 5.27 yüklendi (yeni mağaza, Ramazan, Son Hak, duraklatma, davet)"
+    "TestFlight 5.34 yüklendi (resimli mağaza, güvenlik, Ramazan fenerleri, Redmi takılma düzeltmesi)"
    ],
-   "next": "Emre telefonda baksın",
+   "next": "Telefonda: satın alma, geri yükleme, harita indirme, reklam, ses, bildirim",
    "rule": "Kritik hata varsa onay vermez."
   }
  },
@@ -121,8 +122,8 @@
   "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2026-12-31T23:11:27+03:00",
- "by": "Sandık simgesi",
+ "updated": "2027-01-01T12:27:07+03:00",
+ "by": "TestFlight 5.34",
  "morning": {
   "date": "2026-11-19",
   "time": "09:15",
