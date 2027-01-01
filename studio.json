@@ -38,6 +38,7 @@
   "ui": {
    "st": "wait",
    "today": [
+    "Karakter ekranı mağaza gibi açık mavi oldu (Unity'de geçti)",
     "Harita 1 ana sayfasından sandık simgesi kaldırıldı (Unity'de geçti)",
     "Mağazada 5 bölüme resimli arka plan (Unity'de geçti)",
     "Reklamsız pakette video oynuyor (Unity'de geçti)"
@@ -122,8 +123,8 @@
   "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2027-01-01T12:27:07+03:00",
- "by": "TestFlight 5.34",
+ "updated": "2027-01-01T15:02:50+03:00",
+ "by": "UI",
  "morning": {
   "date": "2026-11-19",
   "time": "09:15",
