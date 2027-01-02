@@ -3,9 +3,9 @@
   "dir": {
    "st": "wait",
    "today": [
-    "TestFlight 5.16 yüklendi (30 Ara 19:25)"
+    "TestFlight 5.43 yüklendi (2 Oca 19:11): mağaza düzeni, Kar Fırtınası açık"
    ],
-   "next": "Emre telefonda baksın",
+   "next": "Emre oynasın, sonra yayın kararı",
    "rule": "QA ve Build Size onayı olmadan yayına izin vermez."
   },
   "map": {
@@ -70,10 +70,9 @@
   "live": {
    "st": "live",
    "today": [
-    "Kış Festivali: ödül uyarısı + duyuru en fazla 2 kez (3.48).",
-    "Tüm ödülleri alan oyuncuda pistte hediye yok."
+    "Kar Fırtınası TestFlight'ta açık, açılışta kar küresi"
    ],
-   "next": "31 Aralık festival bitişi.",
+   "next": "Mağazada açık mı: Emre'nin kararı (kodda 1-14 Ocak)",
    "rule": "Aynı anda tek kampanya."
   },
   "psy": {
@@ -98,18 +97,18 @@
   "size": {
    "st": "ok",
    "today": [
-    "5.34 iPhone 11: telefonda 452 MB (5.27: 454)",
+    "5.43 iPhone indirme 192,9 MB (sınır 200), telefonda 324,5 MB",
     "Paket kapısı 8/8 tamam"
    ],
-   "next": "Apple indirme ölçümü mağazadan önce",
+   "next": "Android paketi yayından önce ölçülecek",
    "rule": "Optimize edilmeden yayın yok."
   },
   "qa": {
    "st": "wait",
    "today": [
-    "TestFlight 5.34 yüklendi (resimli mağaza, güvenlik, Ramazan fenerleri, Redmi takılma düzeltmesi)"
+    "5.43 Unity'de geçti: yeni oyuncu, 7 harita yıldızları, Hızlı Tur, kar küresi"
    ],
-   "next": "Telefonda: satın alma, geri yükleme, harita indirme, reklam, ses, bildirim",
+   "next": "Telefonda: akıcılık, satın alma, reklam, ses, bildirim",
    "rule": "Kritik hata varsa onay vermez."
   }
  },
@@ -123,8 +122,8 @@
   "Kış Festivali vitrini (iOS etkinlik + Play promosyon).",
   "Yayın öncesi otomatik deneme aracı."
  ],
- "updated": "2027-01-01T15:02:50+03:00",
- "by": "UI",
+ "updated": "2027-01-02T19:19:31+03:00",
+ "by": "Yayın",
  "morning": {
   "date": "2026-11-19",
   "time": "09:15",
